@@ -22,7 +22,7 @@ class _ManageUsersScreenState extends State<ManageUsersScreen> {
     loadUsers();
   }
 
-  loadUsers() async {
+  Future<void> loadUsers() async {
     setState(() {
       isLoading = true;
     });
@@ -72,7 +72,7 @@ class _ManageUsersScreenState extends State<ManageUsersScreen> {
                   email: emailController.text,
                   password: user.password,
                   role: "tourist",
-                ),
+                  ),
               );
 
               Navigator.pop(context);

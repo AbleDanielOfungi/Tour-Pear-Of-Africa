@@ -4,6 +4,9 @@ import '../../data/models/user_model.dart';
 
 class AuthProvider extends ChangeNotifier {
   final AuthService _authService = AuthService();
+  // String? _debugOtp;
+
+  // String? get debugOtp => _debugOtp;
 
   UserModel? currentUser;
 
@@ -19,24 +22,6 @@ class AuthProvider extends ChangeNotifier {
     return false;
   }
 
-  // Future<bool> register(
-  //   String name,
-  //   String email,
-  //   String password,
-  //   String s,
-  // ) async {
-  //   final user = UserModel(
-  //     name: name,
-  //     email: email,
-  //     password: password,
-  //     role: '',
-  //   );
-
-  //   await _authService.register(user);
-
-  //   return true;
-  // }
-
   Future<bool> register(
     String name,
     String email,
@@ -47,8 +32,7 @@ class AuthProvider extends ChangeNotifier {
       name: name.trim(),
       email: email.trim(),
       password: password,
-      role: role.toLowerCase(), // ensure lowercase for consistency
-    );
+      role: role.toLowerCase(), );
 
     await _authService.register(user);
 
@@ -62,4 +46,7 @@ class AuthProvider extends ChangeNotifier {
 
     notifyListeners();
   }
+
+//   Future<dynamic> verifyOtp(String otp) async {}
 }
+

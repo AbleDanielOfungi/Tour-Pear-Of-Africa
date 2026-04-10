@@ -20,7 +20,7 @@ class DatabaseService {
           name TEXT,
           email TEXT UNIQUE,
           password TEXT,
-          role TEXT
+          role TEXT 
         )
         ''');
 

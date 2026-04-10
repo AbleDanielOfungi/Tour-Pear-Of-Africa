@@ -1,4 +1,4 @@
-package com.example.tpa
+package com.example.attendance_app
 
 import io.flutter.embedding.android.FlutterActivity
 

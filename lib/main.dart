@@ -1,3 +1,4 @@
+
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:tpa/features/authentication/presentation/provider/auth_provider.dart'
@@ -5,6 +6,8 @@ import 'package:tpa/features/authentication/presentation/provider/auth_provider.
 import 'package:tpa/features/authentication/presentation/screens/login.dart';
 
 void main() {
+  // WidgetsFlutterBinding.ensureInitialized();
+  
   runApp(const TourismVRApp());
 }
 

@@ -1,6 +1,8 @@
+// import 'dart:io';
 import 'dart:io';
+
 import 'package:flutter/material.dart';
-import 'package:panorama/panorama.dart';
+import 'package:panorama_viewer/panorama_viewer.dart';
 
 class VRViewScreen extends StatelessWidget {
   final String imagePath;
@@ -11,8 +13,9 @@ class VRViewScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: const Text("VR Experience")),
-
-      body: Panorama(child: Image.file(File(imagePath))),
+      body: PanoramaViewer(
+        child: Image.file(File(imagePath), fit: BoxFit.cover),
+      ),
     );
   }
 }
