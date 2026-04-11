@@ -30,12 +30,15 @@ id INTEGER PRIMARY KEY AUTOINCREMENT,
 name TEXT,
 location TEXT,
 description TEXT,
+category TEXT,
 imagePath TEXT,
 vrImagePath TEXT,
 videoPath TEXT,
-audioGuidePath TEXT
-)
-''');
+vrVideoPath TEXT,
+audioGuidePath TEXT,
+latitude REAL,
+longitude REAL
+)''');
 
         // default admin
         await db.insert("users", {
