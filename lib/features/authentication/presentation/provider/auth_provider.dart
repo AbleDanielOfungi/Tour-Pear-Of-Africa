@@ -27,12 +27,15 @@ class AuthProvider extends ChangeNotifier {
     String email,
     String password,
     String role, // receive role as parameter
+    String phone,
   ) async {
     final user = UserModel(
       name: name.trim(),
       email: email.trim(),
       password: password,
-      role: role.toLowerCase(), );
+      role: role.toLowerCase(),
+      phone: phone.trim(),
+    );
 
     await _authService.register(user);
 
@@ -47,6 +50,5 @@ class AuthProvider extends ChangeNotifier {
     notifyListeners();
   }
 
-//   Future<dynamic> verifyOtp(String otp) async {}
+  //   Future<dynamic> verifyOtp(String otp) async {}
 }
-

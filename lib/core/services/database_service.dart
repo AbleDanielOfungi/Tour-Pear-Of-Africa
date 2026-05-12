@@ -20,9 +20,35 @@ class DatabaseService {
           name TEXT,
           email TEXT UNIQUE,
           password TEXT,
-          role TEXT 
+          role TEXT,
+          phone TEXT
         )
         ''');
+
+        await db.execute('''
+        CREATE TABLE liked_destinations(
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  userId INTEGER,
+  destinationId INTEGER
+)''');
+
+
+        await db.execute('''
+CREATE TABLE agencies(
+id INTEGER PRIMARY KEY AUTOINCREMENT,
+name TEXT,
+location TEXT,
+description TEXT,
+services TEXT,
+imagePath TEXT,
+phone TEXT,
+whatsapp TEXT,
+website TEXT
+)
+
+ ''');
+
+
 
         await db.execute('''
 CREATE TABLE destinations(
@@ -39,6 +65,20 @@ audioGuidePath TEXT,
 latitude REAL,
 longitude REAL
 )''');
+
+        await db.execute('''
+CREATE TABLE hotels(
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  name TEXT,
+  location TEXT,
+  description TEXT,
+  imagePath TEXT,
+  phone TEXT,
+  whatsapp TEXT,
+  priceRange TEXT,
+  category TEXT
+)
+''');
 
         // default admin
         await db.insert("users", {

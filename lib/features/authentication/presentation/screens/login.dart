@@ -115,7 +115,7 @@ class _LoginScreenState extends State<LoginScreen> {
                     MaterialPageRoute(builder: (_) => const RegisterScreen()),
                   );
                 },
-                child: const Text("Create Tourist Account"),
+                child: const Text("Register Tourist Account"),
               ),
             ],
           ),

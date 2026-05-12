@@ -47,6 +47,11 @@ dependencies:
   panorama_viewer: ^2.0.7
   google_maps_flutter: ^2.17.0
   url_launcher: ^6.3.2
+  firebase_core: ^4.6.0
+  firebase_auth: ^6.3.0
+  printing: ^5.14.3
+  pdf: ^3.12.0
+  flutter_launcher_icons: ^0.14.4
  
 
 dev_dependencies:
@@ -71,11 +76,24 @@ flutter:
   # the material Icons class.
   uses-material-design: true
 
+  # flutter_launcher_icons:
+  # android: true
+  # ios: true
+  # image_path: "assets/tourist.jpg"
+  # adaptive_icon_background: "#0F172A"
+  # adaptive_icon_foreground: "assets/tourist.jpg"
+
+  flutter_icons:
+    android: true
+    ios: true
+    image_path: "assets/lion.jpg"
+    adaptive_icon_background: "#ffffff"
+    adaptive_icon_foreground: "assets/lion.jpg"
 
 
   # To add assets to your application, add an assets section, like this:
-  # assets:
-  #   - images/a_dot_burr.jpeg
+  assets:
+     - assets/
   #   - images/a_dot_ham.jpeg
 
   # An image asset can refer to one or more resolution-specific "variants", see

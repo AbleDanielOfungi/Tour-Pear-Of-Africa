@@ -5,6 +5,7 @@ class UserModel {
   final String email;
   final String password;
   final String role;
+  final String phone;
 
   UserModel({
     this.id,
@@ -12,6 +13,7 @@ class UserModel {
     required this.email,
     required this.password,
     required this.role,
+    required this.phone,
   });
 
   // Convert UserModel to Map for SQLite
@@ -33,6 +35,7 @@ class UserModel {
       email: map["email"],
       password: map["password"],
       role: map["role"],
+      phone: map["phone"] ?? '', // Handle null phone numbers
     );
   }
 
@@ -43,6 +46,7 @@ class UserModel {
     String? email,
     String? password,
     String? role,
+    String? phone,
   }) {
     return UserModel(
       id: id ?? this.id,
@@ -50,7 +54,7 @@ class UserModel {
       email: email ?? this.email,
       password: password ?? this.password,
       role: role ?? this.role,
+      phone: phone ?? this.phone,
     );
   }
 }
-

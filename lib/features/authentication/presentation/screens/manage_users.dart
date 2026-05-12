@@ -22,7 +22,7 @@ class _ManageUsersScreenState extends State<ManageUsersScreen> {
     loadUsers();
   }
 
-  Future<void> loadUsers() async {
+  loadUsers() async {
     setState(() {
       isLoading = true;
     });
@@ -72,6 +72,7 @@ class _ManageUsersScreenState extends State<ManageUsersScreen> {
                   email: emailController.text,
                   password: user.password,
                   role: "tourist",
+                  phone: user.phone,
                   ),
               );
 
